@@ -8,7 +8,7 @@ const days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'
 const channels = [
   { label: 'Instagram', href: 'https://www.instagram.com/themodelfuture_' },
   { label: 'Microsoft Teams', href: 'https://teams.live.com/l/invite/FAAXYmueid-T7ZTWQg?v=g1' },
-  { label: 'WhatsApp', href: 'https://wa.me/19299395180' },
+  { label: 'WhatsApp', href: 'https://wa.me/message/CYFLX5WKJJ4KB1' },
   { label: 'Email', href: 'mailto:info@themodelfuture.com' },
   { label: 'Telegram', href: 'https://t.me/themodelfuture' },
 ]
@@ -27,7 +27,7 @@ export function ContactSection() {
           </p>
 
           <a
-            href="https://wa.me/19299395180"
+            href="https://wa.me/message/CYFLX5WKJJ4KB1"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 rounded-full bg-whatsapp px-8 py-4 text-lg font-bold text-primary-foreground transition-opacity hover:opacity-90"
